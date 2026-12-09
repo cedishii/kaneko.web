@@ -1,25 +1,25 @@
 {
-  "generatedAt": "2026-10-14T15:25:43.403Z",
+  "generatedAt": "2026-12-09T10:46:09.684Z",
   "username": "cedishii",
   "profile": {
     "login": "cedishii",
     "name": "Cedrick Kaneko",
     "avatarUrl": "https://avatars.githubusercontent.com/u/141969356?v=4",
     "bio": "Cybersecurity Graduate from Mapua University | BSIT ",
-    "publicRepos": 16,
-    "followers": 7,
+    "publicRepos": 21,
+    "followers": 8,
     "following": 8,
     "htmlUrl": "https://github.com/cedishii",
     "createdAt": "2023-08-10T22:52:22Z"
   },
-  "stars": 2,
+  "stars": 3,
   "contributions": {
     "source": "github-graphql",
-    "total": 216,
+    "total": 531,
     "years": [
       {
         "year": 2026,
-        "total": 195
+        "total": 510
       },
       {
         "year": 2025,
@@ -6083,7 +6083,7 @@
       {
         "date": "2026-04-24",
         "count": 25,
-        "level": 4
+        "level": 3
       },
       {
         "date": "2026-04-25",
@@ -6253,7 +6253,7 @@
       {
         "date": "2026-05-28",
         "count": 15,
-        "level": 3
+        "level": 2
       },
       {
         "date": "2026-05-29",
@@ -6453,12 +6453,12 @@
       {
         "date": "2026-07-07",
         "count": 9,
-        "level": 2
+        "level": 1
       },
       {
         "date": "2026-07-08",
         "count": 12,
-        "level": 3
+        "level": 2
       },
       {
         "date": "2026-07-09",
@@ -6503,7 +6503,7 @@
       {
         "date": "2026-07-17",
         "count": 7,
-        "level": 2
+        "level": 1
       },
       {
         "date": "2026-07-18",
@@ -6908,7 +6908,7 @@
       {
         "date": "2026-10-06",
         "count": 7,
-        "level": 2
+        "level": 1
       },
       {
         "date": "2026-10-07",
@@ -6938,34 +6938,473 @@
       {
         "date": "2026-10-12",
         "count": 18,
-        "level": 4
+        "level": 2
       },
       {
         "date": "2026-10-13",
         "count": 8,
-        "level": 2
+        "level": 1
       },
       {
         "date": "2026-10-14",
-        "count": 20,
+        "count": 7,
+        "level": 1
+      },
+      {
+        "date": "2026-10-15",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-16",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-17",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-18",
+        "count": 7,
+        "level": 1
+      },
+      {
+        "date": "2026-10-19",
+        "count": 2,
+        "level": 1
+      },
+      {
+        "date": "2026-10-20",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-21",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-22",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-23",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-24",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-25",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-26",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-27",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-28",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-29",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-30",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-31",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-01",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-02",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-03",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-04",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-05",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-06",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-07",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-08",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-09",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-10",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-11",
+        "count": 3,
+        "level": 1
+      },
+      {
+        "date": "2026-11-12",
+        "count": 68,
         "level": 4
+      },
+      {
+        "date": "2026-11-13",
+        "count": 52,
+        "level": 4
+      },
+      {
+        "date": "2026-11-14",
+        "count": 28,
+        "level": 3
+      },
+      {
+        "date": "2026-11-15",
+        "count": 2,
+        "level": 1
+      },
+      {
+        "date": "2026-11-16",
+        "count": 20,
+        "level": 2
+      },
+      {
+        "date": "2026-11-17",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-18",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-19",
+        "count": 2,
+        "level": 1
+      },
+      {
+        "date": "2026-11-20",
+        "count": 38,
+        "level": 4
+      },
+      {
+        "date": "2026-11-21",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-22",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-23",
+        "count": 42,
+        "level": 4
+      },
+      {
+        "date": "2026-11-24",
+        "count": 14,
+        "level": 2
+      },
+      {
+        "date": "2026-11-25",
+        "count": 4,
+        "level": 1
+      },
+      {
+        "date": "2026-11-26",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-27",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-28",
+        "count": 2,
+        "level": 1
+      },
+      {
+        "date": "2026-11-29",
+        "count": 14,
+        "level": 2
+      },
+      {
+        "date": "2026-11-30",
+        "count": 10,
+        "level": 1
+      },
+      {
+        "date": "2026-12-01",
+        "count": 2,
+        "level": 1
+      },
+      {
+        "date": "2026-12-02",
+        "count": 4,
+        "level": 1
+      },
+      {
+        "date": "2026-12-03",
+        "count": 3,
+        "level": 1
+      },
+      {
+        "date": "2026-12-04",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-05",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-12-06",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-07",
+        "count": 4,
+        "level": 1
+      },
+      {
+        "date": "2026-12-08",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-12-09",
+        "count": 5,
+        "level": 1
       }
     ]
   },
   "repos": [
     {
-      "name": "bir-einvoice",
-      "fullName": "cedishii/bir-einvoice",
+      "name": "shelp",
+      "fullName": "cedishii/shelp",
       "owner": "cedishii",
-      "description": "BIR EIS e-invoice prototype: zero-rated JPY service invoices, PDF and EIS v2.1 JSON",
-      "htmlUrl": "https://github.com/cedishii/bir-einvoice",
+      "description": "Personal manhwa reader: one library across multiple sources",
+      "htmlUrl": "https://github.com/cedishii/shelp",
+      "homepage": null,
+      "language": "Dart",
+      "languages": {
+        "Dart": 361499,
+        "Kotlin": 120
+      },
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "topics": [],
+      "license": "MIT",
+      "createdAt": "2026-12-07T10:23:42Z",
+      "pushedAt": "2026-12-09T07:51:47Z",
+      "analysis": {
+        "category": "project",
+        "categoryReasons": [
+          "Has a README description and real source files"
+        ],
+        "commits": 9,
+        "releases": 7,
+        "fileCount": 134,
+        "treeTruncated": false,
+        "topDirs": [
+          "android",
+          "assets",
+          "docs",
+          "lib",
+          "test",
+          "tool"
+        ],
+        "tech": [
+          "Android",
+          "Dart",
+          "Drift",
+          "Flutter",
+          "Riverpod",
+          "go_router"
+        ],
+        "readme": {
+          "title": "shelp",
+          "summary": "A shelf on your phone: a personal Android manhwa reader that brings several sources into one library.",
+          "headings": [
+            "Status",
+            "Stack",
+            "Run and test",
+            "Documentation",
+            "License"
+          ],
+          "features": []
+        },
+        "ownership": {
+          "yourCommits": 9,
+          "totalCommits": 9,
+          "contributors": [
+            {
+              "login": "cedishii",
+              "commits": 9
+            }
+          ],
+          "soleAuthor": true
+        },
+        "screenshots": []
+      }
+    },
+    {
+      "name": "maacro",
+      "fullName": "cedishii/maacro",
+      "owner": "cedishii",
+      "description": "Free, open-source macro for Anime Adventures (Roblox): auto play, placement & upgrades, Infinity Castle, self-recovery, Discord updates.",
+      "htmlUrl": "https://github.com/cedishii/maacro",
       "homepage": null,
       "language": "Python",
       "languages": {
-        "Python": 211518,
-        "HTML": 30149,
-        "CSS": 11965,
-        "Batchfile": 1549
+        "Python": 919430,
+        "Batchfile": 1175
+      },
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "topics": [
+        "anime-adventures",
+        "macro",
+        "pyside6",
+        "python",
+        "roblox"
+      ],
+      "license": "MIT",
+      "createdAt": "2026-11-12T04:40:38Z",
+      "pushedAt": "2026-12-05T07:16:02Z",
+      "analysis": {
+        "category": "project",
+        "categoryReasons": [
+          "Has a README description and real source files"
+        ],
+        "commits": 141,
+        "releases": 1,
+        "fileCount": 146,
+        "treeTruncated": false,
+        "topDirs": [
+          "games",
+          "maacro"
+        ],
+        "tech": [
+          "Python"
+        ],
+        "readme": {
+          "title": "MAACRO",
+          "summary": "[](https://github.com/cedishii/maacro/releases/latest) [](LICENSE)",
+          "headings": [
+            "Download",
+            "Features",
+            "Modes",
+            "Layout",
+            "Progress",
+            "License and credits"
+          ],
+          "features": [
+            "Modes for Story (through the acts, or farm one), Infinite (Replay after each run), Challenge, any other stage (legend, raids, portals), Summer Event, Infinity Castle and Sky Portal.",
+            "Places and upgrades units by your per-unit settings, using circled placement zones per map (and walks to a better spot first on some maps).",
+            "Picks cards (Star Golem first, buffs over debuffs, the mildest debuff when all are red, never enemy regen).",
+            "Recovers on its own: retries, other ways past a stuck screen, Reconnect after a disconnect, restarts its own parts if one stops — and alerts you if it truly can't.",
+            "Session goals: stop by itself after N runs, after so long, or after too many losses in a row — then a Discord summary, and optionally close Roblox.",
+            "Auto-rejoin: opens Roblox again on your private server link (or a public server) when it closes, crashes or stays disconnected.",
+            "Stats page: every run ever recorded — totals, today, streaks, runs per hour, insights (best map per hour, card styles compared, where the losses are), a 14-day chart, and results per map, per stage kind and per day (misread map names are matched up).",
+            "Time to goal: how long until the session goal at this session's pace.",
+            "Overnight: keeps the PC awake, carries on after a crash or a Windows restart, opens with Windows, starts at a clock time, and restarts Roblox every few hours between matches.",
+            "Loss replays: a short video of the minutes before each defeat (!replay on Discord).",
+            "Your own play: record how you play a map once (Record button, or say yes when a new map is loading) and MAACRO plays that map the same way, in step with the waves.",
+            "Profiles and share codes: keep a setup per stage or team, switch in one click, and share a setup as one line of text (MAACRO1:…).",
+            "Per-unit plans: upgrade a unit only up to N, place or upgrade it only from wave N.",
+            "Setup check: finds window, screen-reading and unit-setup problems before they cost runs.",
+            "Profiles by map: a profile named after a map is used by itself on that map.",
+            "Discord remote control: !status, !stats, !ss, !start, !stop, !rejoin, !mode story, !goal 50, !replay from your phone, through a Discord bot of your own."
+          ]
+        },
+        "ownership": {
+          "yourCommits": 141,
+          "totalCommits": 141,
+          "contributors": [
+            {
+              "login": "cedishii",
+              "commits": 141
+            }
+          ],
+          "soleAuthor": true
+        },
+        "screenshots": []
+      }
+    },
+    {
+      "name": "civil-service-runner",
+      "fullName": "cedishii/civil-service-runner",
+      "owner": "cedishii",
+      "description": "Universal AI-powered study game: import any learning material, play it as a 3D runner (working name)",
+      "htmlUrl": "https://github.com/cedishii/civil-service-runner",
+      "homepage": null,
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 1060714,
+        "CSS": 49655,
+        "JavaScript": 14009,
+        "PLpgSQL": 6415,
+        "HTML": 2298,
+        "Java": 1688
       },
       "stars": 0,
       "forks": 0,
@@ -6973,52 +7412,466 @@
       "archived": false,
       "topics": [],
       "license": null,
-      "createdAt": "2026-10-14T13:46:18Z",
-      "pushedAt": "2026-10-14T15:23:16Z",
+      "createdAt": "2026-11-29T05:12:25Z",
+      "pushedAt": "2026-12-01T02:05:36Z",
       "analysis": {
         "category": "project",
         "categoryReasons": [
           "Has a README description and real source files"
         ],
-        "commits": 33,
-        "releases": 0,
-        "fileCount": 77,
+        "commits": 25,
+        "releases": 15,
+        "fileCount": 863,
         "treeTruncated": false,
         "topDirs": [
-          "assets",
+          "apps",
+          "art",
           "docs",
-          "einvoice",
-          "tests",
-          "tools"
+          "scripts",
+          "supabase"
         ],
         "tech": [
+          "Android",
           "CSS",
           "HTML",
-          "Python"
+          "Java",
+          "Node.js",
+          "React",
+          "SQL",
+          "Supabase",
+          "TypeScript",
+          "Vite",
+          "pdf-lib"
         ],
         "readme": {
-          "title": "Micronet e-Invoice (BIR EIS prototype)",
-          "summary": "A small local app for Micronet Software Manila, Inc. It issues zero-rated Service Invoices to clients in Japan, billed in JPY with the PHP equivalent, prints them as PDF, and exports each one as an e-invoice in BIR's Electronic Invoicing System (EIS) JSON format v2.1, checked by a built-in validator.",
+          "title": "Civil Service Runner (working name)",
+          "summary": "A mobile-first study game: import almost any learning material (PDF, Word, PowerPoint, notes, photos of pages), turn it into a source-cited, validated question bank, then practise it inside a 3D endless runner and calm study modes that adapt to what you still need to learn.",
           "headings": [
-            "Open it (Windows)",
-            "Using it",
-            "E-mailing invoices",
-            "BIR e-invoice JSON",
-            "Sending to BIR",
-            "How amounts are calculated",
-            "Settings (.env)",
-            "Back up",
-            "Development"
+            "Status",
+            "Screenshots",
+            "Run it",
+            "Android",
+            "Optional AI generation (free)",
+            "Structure",
+            "Documentation"
           ],
           "features": []
         },
         "ownership": {
-          "yourCommits": 33,
-          "totalCommits": 33,
+          "yourCommits": 25,
+          "totalCommits": 25,
           "contributors": [
             {
               "login": "cedishii",
-              "commits": 33
+              "commits": 25
+            }
+          ],
+          "soleAuthor": true
+        },
+        "screenshots": [
+          {
+            "src": "/github/civil-service-runner/docs_screenshots_01-home.jpg",
+            "path": "docs/screenshots/01-home.jpg"
+          },
+          {
+            "src": "/github/civil-service-runner/docs_screenshots_03-run-board.jpg",
+            "path": "docs/screenshots/03-run-board.jpg"
+          },
+          {
+            "src": "/github/civil-service-runner/docs_screenshots_04-run-answer-gate.jpg",
+            "path": "docs/screenshots/04-run-answer-gate.jpg"
+          },
+          {
+            "src": "/github/civil-service-runner/docs_screenshots_06-run-feedback.jpg",
+            "path": "docs/screenshots/06-run-feedback.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ConsultSiya",
+      "fullName": "cedishii/ConsultSiya",
+      "owner": "cedishii",
+      "description": "thesis project",
+      "htmlUrl": "https://github.com/cedishii/ConsultSiya",
+      "homepage": "https://consult-siya.vercel.app",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 1301120,
+        "JavaScript": 317894,
+        "CSS": 9054
+      },
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "topics": [],
+      "license": null,
+      "createdAt": "2026-04-09T03:05:32Z",
+      "pushedAt": "2026-11-22T20:50:33Z",
+      "analysis": {
+        "category": "project",
+        "categoryReasons": [
+          "Has a README description and real source files"
+        ],
+        "commits": 447,
+        "releases": 0,
+        "fileCount": 111,
+        "treeTruncated": false,
+        "topDirs": [
+          "backend",
+          "frontend"
+        ],
+        "tech": [
+          "CSS",
+          "Cloudinary",
+          "Docker",
+          "ExcelJS",
+          "Express",
+          "Helmet",
+          "JWT",
+          "Multer",
+          "Next.js",
+          "Node.js",
+          "Nodemailer",
+          "PDFKit",
+          "PostgreSQL",
+          "Rate limiting",
+          "React",
+          "Recharts",
+          "SQL",
+          "Tailwind CSS",
+          "TypeScript",
+          "Vercel",
+          "bcrypt",
+          "express-validator",
+          "pdf-lib"
+        ],
+        "readme": {
+          "title": "Consulta",
+          "summary": "Academic consultation booking system for Mapúa University SOIT. Students book consultation slots with professors. Professors manage schedules and log outcomes. Admins monitor all activity.",
+          "headings": [
+            "Tech Stack",
+            "Project Structure",
+            "Getting Started",
+            "Prerequisites",
+            "1. Database",
+            "2. Backend",
+            "3. Frontend",
+            "Deployment",
+            "Roles & Features",
+            "Student",
+            "Professor",
+            "Admin",
+            "Security",
+            "Implemented",
+            "To-do for production",
+            "API Endpoints",
+            "Auth — /api/auth",
+            "Chatbot — /api/chat",
+            "Schedules — /api/schedules",
+            "Consultations — /api/consultations"
+          ],
+          "features": [
+            "Browse professor availability and book consultation slots",
+            "Choose date, time, mode (Face-to-Face / Online), and nature of concern",
+            "View, cancel, and track consultation history grouped by quarter",
+            "Download blank advising slip template; upload signed form after session",
+            "Password reset — request a reset link via email; set a new password via token",
+            "Home page — current academic week, term progress, countdown to finals",
+            "Help Center — usage guide, submission guidelines, expandable FAQs",
+            "Chatbot — full FAQ widget powered by Claude API; answers questions about professors, booking steps, policies, and concern types",
+            "My Consultations — confirm (with optional meeting link for Online), complete (action taken, referral, remarks), or reschedule bookings",
+            "Manage Schedules — create slots with multiple time ranges per date, set location",
+            "Export Report — PDF or Excel report filtered by period (week / semester / year)",
+            "History — past sessions grouped by quarter",
+            "Home and Help Center accessible from sidebar",
+            "View all consultations with stats (total / pending / confirmed / completed / cancelled)",
+            "User management: approve, reject, deactivate/reactivate, create, delete accounts",
+            "Promote/demote professors to/from admin (max 2 admins enforced)"
+          ]
+        },
+        "ownership": {
+          "yourCommits": 78,
+          "totalCommits": 447,
+          "contributors": [
+            {
+              "login": "GeeCyy",
+              "commits": 308
+            },
+            {
+              "login": "cedishii",
+              "commits": 78
+            },
+            {
+              "login": "akujeeez",
+              "commits": 61
+            }
+          ],
+          "soleAuthor": false
+        },
+        "screenshots": []
+      }
+    },
+    {
+      "name": "tap2x",
+      "fullName": "cedishii/tap2x",
+      "owner": "cedishii",
+      "description": "Windows auto-clicker for the Roblox 2x tap power button",
+      "htmlUrl": "https://github.com/cedishii/tap2x",
+      "homepage": null,
+      "language": "C#",
+      "languages": {
+        "C#": 23193
+      },
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "topics": [],
+      "license": null,
+      "createdAt": "2026-11-19T11:12:07Z",
+      "pushedAt": "2026-11-19T11:12:14Z",
+      "analysis": {
+        "category": "project",
+        "categoryReasons": [
+          "Has a README description and real source files"
+        ],
+        "commits": 1,
+        "releases": 0,
+        "fileCount": 4,
+        "treeTruncated": false,
+        "topDirs": [],
+        "tech": [],
+        "readme": {
+          "title": "Tap2x",
+          "summary": "A small Windows auto-clicker that watches the Roblox window for the purple \"2x tap power\" button and clicks it when it appears.",
+          "headings": [
+            "Use",
+            "Build",
+            "Diagnostics"
+          ],
+          "features": []
+        },
+        "ownership": {
+          "yourCommits": 1,
+          "totalCommits": 1,
+          "contributors": [
+            {
+              "login": "cedishii",
+              "commits": 1
+            }
+          ],
+          "soleAuthor": true
+        },
+        "screenshots": []
+      }
+    },
+    {
+      "name": "screen-number-typer",
+      "fullName": "cedishii/screen-number-typer",
+      "owner": "cedishii",
+      "description": "Read numbers off the screen on Windows: Python package, command line and desktop tool",
+      "htmlUrl": "https://github.com/cedishii/screen-number-typer",
+      "homepage": null,
+      "language": "Python",
+      "languages": {
+        "Python": 39264,
+        "Batchfile": 169
+      },
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "topics": [],
+      "license": null,
+      "createdAt": "2026-11-11T06:45:24Z",
+      "pushedAt": "2026-11-12T09:20:19Z",
+      "analysis": {
+        "category": "project",
+        "categoryReasons": [
+          "Has a README description and real source files"
+        ],
+        "commits": 5,
+        "releases": 0,
+        "fileCount": 55,
+        "treeTruncated": false,
+        "topDirs": [
+          "src",
+          "tests"
+        ],
+        "tech": [
+          "Python"
+        ],
+        "readme": {
+          "title": "screen-numbers",
+          "summary": "Reads numbers off the screen on Windows. It screenshots the middle of the screen, finds the main number (the biggest one, preferring the centre) and can type it into an answer box.",
+          "headings": [
+            "Install",
+            "1. From Python",
+            "2. From any other app",
+            "Fonts OCR misreads",
+            "3. Desktop tool",
+            "How it reads"
+          ],
+          "features": []
+        },
+        "ownership": {
+          "yourCommits": 5,
+          "totalCommits": 5,
+          "contributors": [
+            {
+              "login": "cedishii",
+              "commits": 5
+            }
+          ],
+          "soleAuthor": true
+        },
+        "screenshots": []
+      }
+    },
+    {
+      "name": "commanddeck",
+      "fullName": "cedishii/commanddeck",
+      "owner": "cedishii",
+      "description": "A Windows desktop controller for CMD and PowerShell: quick actions, command discovery and real terminal sessions.",
+      "htmlUrl": "https://github.com/cedishii/commanddeck",
+      "homepage": null,
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 295850,
+        "Rust": 282704,
+        "PowerShell": 4840,
+        "CSS": 4299,
+        "JavaScript": 735,
+        "HTML": 359
+      },
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "topics": [],
+      "license": "MIT",
+      "createdAt": "2026-10-18T05:23:16Z",
+      "pushedAt": "2026-10-18T21:07:41Z",
+      "analysis": {
+        "category": "project",
+        "categoryReasons": [
+          "Has a README description and real source files"
+        ],
+        "commits": 8,
+        "releases": 0,
+        "fileCount": 128,
+        "treeTruncated": false,
+        "topDirs": [
+          "assets",
+          "catalog",
+          "docs",
+          "public",
+          "scripts",
+          "src-tauri",
+          "src"
+        ],
+        "tech": [
+          "CSS",
+          "HTML",
+          "Node.js",
+          "React",
+          "Tailwind CSS",
+          "TypeScript",
+          "Vite"
+        ],
+        "readme": {
+          "title": "CommandDeck",
+          "summary": "A Windows desktop controller for CMD and PowerShell.",
+          "headings": [
+            "Prerequisites (development)",
+            "Development",
+            "Documentation",
+            "Author"
+          ],
+          "features": []
+        },
+        "ownership": {
+          "yourCommits": 8,
+          "totalCommits": 8,
+          "contributors": [
+            {
+              "login": "cedishii",
+              "commits": 8
+            }
+          ],
+          "soleAuthor": true
+        },
+        "screenshots": []
+      }
+    },
+    {
+      "name": "kaneko.web",
+      "fullName": "cedishii/kaneko.web",
+      "owner": "cedishii",
+      "description": "kaneko.web is my personal tech portfolio where I showcase everything I’m building and learning — from system administration and server setups to cybersecurity projects and web deployments. It’s my space to track progress, share work, and grow as a tech professional.",
+      "htmlUrl": "https://github.com/cedishii/kaneko.web",
+      "homepage": "https://kaneko-web.vercel.app",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 169351,
+        "CSS": 4525,
+        "JavaScript": 465
+      },
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "topics": [],
+      "license": null,
+      "createdAt": "2026-07-30T13:00:09Z",
+      "pushedAt": "2026-10-14T15:27:10Z",
+      "analysis": {
+        "category": "project",
+        "categoryReasons": [
+          "Has a README description and real source files"
+        ],
+        "commits": 3,
+        "releases": 0,
+        "fileCount": 50,
+        "treeTruncated": false,
+        "topDirs": [
+          "scripts",
+          "src"
+        ],
+        "tech": [
+          "CSS",
+          "Next.js",
+          "Node.js",
+          "React",
+          "Tailwind CSS",
+          "TypeScript"
+        ],
+        "readme": {
+          "title": "~/kaneko_ — personal portfolio",
+          "summary": "Personal developer portfolio of Cedrick Miguel Peji Kaneko: a dark, purple-accented site with a sidebar layout, live GitHub data (all-time contribution graph, repositories), project case studies built from verified repository information, and editable experience and skills.",
+          "headings": [
+            "Run it locally",
+            "Where everything is configured",
+            "GitHub username",
+            "Résumé",
+            "Projects",
+            "GitHub data: how it works",
+            "Contribution graph data source",
+            "Deploying (Vercel)",
+            "Accessibility and performance notes",
+            "Project structure"
+          ],
+          "features": []
+        },
+        "ownership": {
+          "yourCommits": 3,
+          "totalCommits": 3,
+          "contributors": [
+            {
+              "login": "cedishii",
+              "commits": 3
             }
           ],
           "soleAuthor": true
@@ -7117,79 +7970,6 @@
       }
     },
     {
-      "name": "kaneko.web",
-      "fullName": "cedishii/kaneko.web",
-      "owner": "cedishii",
-      "description": "kaneko.web is my personal tech portfolio where I showcase everything I’m building and learning — from system administration and server setups to cybersecurity projects and web deployments. It’s my space to track progress, share work, and grow as a tech professional.",
-      "htmlUrl": "https://github.com/cedishii/kaneko.web",
-      "homepage": null,
-      "language": "TypeScript",
-      "languages": {
-        "TypeScript": 166479,
-        "CSS": 4525,
-        "JavaScript": 465
-      },
-      "stars": 0,
-      "forks": 0,
-      "fork": false,
-      "archived": false,
-      "topics": [],
-      "license": null,
-      "createdAt": "2026-07-30T13:00:09Z",
-      "pushedAt": "2026-10-13T15:06:00Z",
-      "analysis": {
-        "category": "project",
-        "categoryReasons": [
-          "Has a README description and real source files"
-        ],
-        "commits": 2,
-        "releases": 0,
-        "fileCount": 50,
-        "treeTruncated": false,
-        "topDirs": [
-          "scripts",
-          "src"
-        ],
-        "tech": [
-          "CSS",
-          "Next.js",
-          "Node.js",
-          "React",
-          "Tailwind CSS",
-          "TypeScript"
-        ],
-        "readme": {
-          "title": "~/kaneko_ — personal portfolio",
-          "summary": "Personal developer portfolio of Cedrick Miguel Peji Kaneko: a dark, purple-accented site with a sidebar layout, live GitHub data (all-time contribution graph, repositories), project case studies built from verified repository information, and editable experience and skills.",
-          "headings": [
-            "Run it locally",
-            "Where everything is configured",
-            "GitHub username",
-            "Résumé",
-            "Projects",
-            "GitHub data: how it works",
-            "Contribution graph data source",
-            "Deploying (Vercel)",
-            "Accessibility and performance notes",
-            "Project structure"
-          ],
-          "features": []
-        },
-        "ownership": {
-          "yourCommits": 2,
-          "totalCommits": 2,
-          "contributors": [
-            {
-              "login": "cedishii",
-              "commits": 2
-            }
-          ],
-          "soleAuthor": true
-        },
-        "screenshots": []
-      }
-    },
-    {
       "name": "project-1000",
       "fullName": "cedishii/project-1000",
       "owner": "cedishii",
@@ -7206,7 +7986,7 @@
         "Swift": 900,
         "Objective-C": 38
       },
-      "stars": 0,
+      "stars": 1,
       "forks": 0,
       "fork": false,
       "archived": false,
@@ -7448,131 +8228,6 @@
             }
           ],
           "soleAuthor": true
-        },
-        "screenshots": []
-      }
-    },
-    {
-      "name": "ConsultSiya",
-      "fullName": "cedishii/ConsultSiya",
-      "owner": "cedishii",
-      "description": "thesis project",
-      "htmlUrl": "https://github.com/cedishii/ConsultSiya",
-      "homepage": "https://consult-siya.vercel.app",
-      "language": "TypeScript",
-      "languages": {
-        "TypeScript": 1301120,
-        "JavaScript": 317255,
-        "CSS": 9054
-      },
-      "stars": 0,
-      "forks": 0,
-      "fork": false,
-      "archived": false,
-      "topics": [],
-      "license": null,
-      "createdAt": "2026-04-09T03:05:32Z",
-      "pushedAt": "2026-07-24T05:23:36Z",
-      "analysis": {
-        "category": "project",
-        "categoryReasons": [
-          "Has a README description and real source files"
-        ],
-        "commits": 445,
-        "releases": 0,
-        "fileCount": 109,
-        "treeTruncated": false,
-        "topDirs": [
-          "backend",
-          "frontend"
-        ],
-        "tech": [
-          "CSS",
-          "Cloudinary",
-          "Docker",
-          "ExcelJS",
-          "Express",
-          "Helmet",
-          "JWT",
-          "Multer",
-          "Next.js",
-          "Node.js",
-          "Nodemailer",
-          "PDFKit",
-          "PostgreSQL",
-          "Rate limiting",
-          "React",
-          "Recharts",
-          "SQL",
-          "Tailwind CSS",
-          "TypeScript",
-          "Vercel",
-          "bcrypt",
-          "express-validator",
-          "pdf-lib"
-        ],
-        "readme": {
-          "title": "Consulta",
-          "summary": "Academic consultation booking system for Mapúa University SOIT. Students book consultation slots with professors. Professors manage schedules and log outcomes. Admins monitor all activity.",
-          "headings": [
-            "Tech Stack",
-            "Project Structure",
-            "Getting Started",
-            "Prerequisites",
-            "1. Database",
-            "2. Backend",
-            "3. Frontend",
-            "Deployment",
-            "Roles & Features",
-            "Student",
-            "Professor",
-            "Admin",
-            "Security",
-            "Implemented",
-            "To-do for production",
-            "API Endpoints",
-            "Auth — /api/auth",
-            "Chatbot — /api/chat",
-            "Schedules — /api/schedules",
-            "Consultations — /api/consultations"
-          ],
-          "features": [
-            "Browse professor availability and book consultation slots",
-            "Choose date, time, mode (Face-to-Face / Online), and nature of concern",
-            "View, cancel, and track consultation history grouped by quarter",
-            "Download blank advising slip template; upload signed form after session",
-            "Password reset — request a reset link via email; set a new password via token",
-            "Home page — current academic week, term progress, countdown to finals",
-            "Help Center — usage guide, submission guidelines, expandable FAQs",
-            "Chatbot — full FAQ widget powered by Claude API; answers questions about professors, booking steps, policies, and concern types",
-            "My Consultations — confirm (with optional meeting link for Online), complete (action taken, referral, remarks), or reschedule bookings",
-            "Manage Schedules — create slots with multiple time ranges per date, set location",
-            "Export Report — PDF or Excel report filtered by period (week / semester / year)",
-            "History — past sessions grouped by quarter",
-            "Home and Help Center accessible from sidebar",
-            "View all consultations with stats (total / pending / confirmed / completed / cancelled)",
-            "User management: approve, reject, deactivate/reactivate, create, delete accounts",
-            "Promote/demote professors to/from admin (max 2 admins enforced)"
-          ]
-        },
-        "ownership": {
-          "yourCommits": 78,
-          "totalCommits": 445,
-          "contributors": [
-            {
-              "login": "GeeCyy",
-              "commits": 306
-            },
-            {
-              "login": "cedishii",
-              "commits": 78
-            },
-            {
-              "login": "akujeeez",
-              "commits": 61
-            }
-          ],
-          "soleAuthor": false
         },
         "screenshots": []
       }
